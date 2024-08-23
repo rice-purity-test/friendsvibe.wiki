@@ -1,3 +1,5 @@
+![signs your online friend is more than just a username](https://i.ibb.co/kQ6QnPM/signs-your-online-friend-is-more-than-just-a-username.jpg)
+
 In today’s digital age, online friendships are more than just common—they can become really meaningful. Have you noticed your online friend is always there for you or shares details that go beyond casual chat? 
 
 If so, you might be wondering if they’re more than just a username on your screen. There are clear signs that your connection could be deeper. 
@@ -19,6 +21,8 @@ While online friendships can be meaningful, it's essential to be cautious and aw
 Here are the top 10 signs your online friend is more than just a username:
 
 ### 1. Your Conversations Go Beyond the Surface
+
+![your conversation go beyond the surface](https://i.ibb.co/DtC6gdT/your-conversations-go-beyond-the-surface.jpg)
 
 However, if you are only talking about the trivial things in life, then you know that you guys are not a progressing couple. There are cases wherein conversations may touch on issues of faith, aspiration, and view on life – areas that the public usually considers as being indicative of friendship beyond cyberspace.
 
@@ -55,6 +59,8 @@ Talking about future plans, whether it’s meeting in person, playing an online 
 If a day without communication feels strange or you find yourself missing them when they’re offline, it’s a clear sign that they’ve become an important part of your life. This sense of longing suggests that your bond is more than just casual.
 
 ### 10. You’re Honest and Open With Each Other
+
+![you are honest with each other](https://i.ibb.co/q9JWk3T/you-re-honest-and-open-with-each-other.jpg)
 
 A key sign that your online friend is more than just a username is the level of honesty between you. If you can openly discuss your feelings, concerns, and even disagreements without fear of judgment, it shows a deep level of trust and respect. This openness is the foundation of any strong relationship, online or offline.
 
